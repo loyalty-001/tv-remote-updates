@@ -1,6 +1,6 @@
 {
-  "versionName": "1.2.2",
-  "versionCode": 12,
-  "releaseNotes": "Test build.\n\n- New look: black, charcoal and gold, with moon artwork\n- The arrow circle is centred on the remote screen\n- The app is now called TV Remote\n- Updates now come from this public page",
-  "apkUrl": "https://github.com/loyalty-001/tv-remote-updates/releases/download/v1.2.2/TV-Remote.apk"
+  "versionName": "1.2.3",
+  "versionCode": 13,
+  "releaseNotes": "Test build.\n\n- New Your TVs page, with a picture card for each TV\n- New page when a TV is not connected, with Try again\n- If a saved TV needs pairing again, you can now start it from there",
+  "apkUrl": "https://github.com/loyalty-001/tv-remote-updates/releases/download/v1.2.3/TV-Remote.apk"
 }
